@@ -1,0 +1,18 @@
+import nonebot
+from nonebot.adapters.onebot.v11 import Adapter as OneBotV11Adapter
+
+from src.bootstrap import load_config, setup_logger
+
+setup_logger()
+nonebot.init(_env_file=None, **load_config())
+nonebot.get_driver().register_adapter(OneBotV11Adapter)
+nonebot.load_all_plugins(
+    module_path=[
+        "nonebot_plugin_osubot",
+        "nonebot_plugin_picstatus",
+    ],
+    plugin_dir=["src/plugins"],
+)
+
+if __name__ == "__main__":
+    nonebot.run()

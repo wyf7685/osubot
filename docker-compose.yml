@@ -1,9 +1,9 @@
 services:
   osubot:
-    image: wyf7685/onebot:osubot
+    image: wyf7685/bot7685:osubot
     environment:
-      - UID=${id -u}
-      - GID=${id -g}
+      - UID=1002
+      - GID=1002
     volumes:
       - ./config:/app/config
       - ./data:/app/data
@@ -15,8 +15,8 @@ services:
   lagrange:
     image: ghcr.io/lagrangedev/lagrange.onebot:edge
     environment:
-      - UID=${id -u}
-      - GID=${id -g}
+      - UID=1002
+      - GID=1002
     volumes:
       - ./data/lagrange:/app/data
     restart: always

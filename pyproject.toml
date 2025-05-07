@@ -3,8 +3,9 @@ name = "osubot"
 version = "0.1.0"
 description = "Bot7685 - osubot"
 readme = "README.md"
-requires-python = "==3.12.*"
+requires-python = "==3.13.*"
 dependencies = [
+    "gunicorn>=23.0.0",
     "msgspec[yaml]>=0.19.0",
     "nonebot-adapter-onebot>=2.4.6",
     "nonebot-plugin-apscheduler>=0.5.0",
@@ -16,7 +17,7 @@ dependencies = [
 
 [tool.ruff]
 line-length = 88
-target-version = "py312"
+target-version = "py313"
 
 [tool.ruff.format]
 line-ending = "lf"
@@ -106,7 +107,7 @@ extra-standard-library = ["typing_extensions"]
 keep-runtime-typing = true
 
 [tool.pyright]
-pythonVersion = "3.12"
+pythonVersion = "3.13"
 pythonPlatform = "All"
 typeCheckingMode = "recommended"
 ignore = ["data"]                         # nbp-orm stuff

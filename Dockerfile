@@ -29,10 +29,7 @@ COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
 ADD docker/* /
 
 RUN apt-get update && \
-    apt-get install -y --no-install-recommends ffmpeg \
-    locales locales-all fonts-noto libnss3-dev libxss1 libasound2 libxrandr2 libatk1.0-0 libgtk-3-0 libgbm-dev libxshmfence1 && \
-    uvx --no-cache playwright@1.55.0 install chromium --with-deps && \
-    apt-get purge -y --auto-remove && \
+    apt-get install -y --no-install-recommends ffmpeg locales locales-all fonts-noto && \
     chmod +x /entrypoint.sh
 
 ENV PYTHONPATH=/app \

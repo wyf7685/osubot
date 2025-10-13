@@ -14,5 +14,7 @@ nonebot.load_all_plugins(
     plugin_dir=["src/plugins"],
 )
 
+app = nonebot.get_app()
+
 if __name__ == "__main__":
     nonebot.run()

@@ -24,12 +24,13 @@ ENV TZ=Asia/Shanghai \
     LANGUAGE=zh_CN.UTF-8 \
     LC_ALL=zh_CN.UTF-8
 
-COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
-
 ADD docker/* /
 
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
 RUN apt-get update && \
     apt-get install -y --no-install-recommends ffmpeg locales locales-all fonts-noto && \
+    uvx --no-cache playwright@1.55.0 install chromium --with-deps && \
+    rm -rf /var/lib/apt/lists/* && \
     chmod +x /entrypoint.sh
 
 ENV PYTHONPATH=/app \

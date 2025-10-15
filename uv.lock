@@ -946,22 +946,21 @@ wheels = [
 
 [[package]]
 name = "nonebot-plugin-htmlrender"
-version = "0.6.8"
+version = "0.6.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiofiles" },
     { name = "jinja2" },
     { name = "markdown" },
-    { name = "nonebot-plugin-localstore" },
     { name = "nonebot2" },
     { name = "playwright" },
     { name = "pygments" },
     { name = "pymdown-extensions" },
     { name = "python-markdown-math" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c9/8f/e59f63ee53fdf009c185f0c98d0a9b4b68739cf2f4c4ce2460440cca2401/nonebot_plugin_htmlrender-0.6.8.tar.gz", hash = "sha256:8c8ec7fe9d0c1b38d5d2133c36b187ef4edf3c995863f39f0850ef69ab9d1f57", size = 1394413, upload-time = "2025-09-10T06:24:30.854Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/69/b4/bb23fa23ff5a554a64dbfa849fd505f7270f25d9a178f153e9f685e9ee73/nonebot_plugin_htmlrender-0.6.7.tar.gz", hash = "sha256:968b06bdfef10e06ad64c9d945c89000b1eaa82a89d5bae71a0647a3a6271c38", size = 1392554, upload-time = "2025-08-19T03:41:09.054Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/18/f6/69ec701768dd0feeafb77eea4343096d58b189ef16d90723acc9cc0fb052/nonebot_plugin_htmlrender-0.6.8-py3-none-any.whl", hash = "sha256:64b41ef0788449d2c858086b299cb6aef82806c3844cb2706245c1e180a3d7db", size = 1065646, upload-time = "2025-09-10T06:24:28.877Z" },
+    { url = "https://files.pythonhosted.org/packages/75/30/e307374ef0b83fe8dc36004d94332255ff746698af0adb47b3337a7e8305/nonebot_plugin_htmlrender-0.6.7-py3-none-any.whl", hash = "sha256:d782f20dbfd7573944ccd3e4dff2c69daaee8aa5e6f78443ef94057d4126e252", size = 1064240, upload-time = "2025-08-19T03:41:07.025Z" },
 ]
 
 [[package]]
@@ -1155,7 +1154,9 @@ dependencies = [
     { name = "gunicorn" },
     { name = "msgspec", extra = ["yaml"] },
     { name = "nonebot-adapter-onebot" },
+    { name = "nonebot-plugin-alconna" },
     { name = "nonebot-plugin-apscheduler" },
+    { name = "nonebot-plugin-htmlrender" },
     { name = "nonebot-plugin-osubot" },
     { name = "nonebot-plugin-picstatus" },
     { name = "nonebot2", extra = ["fastapi", "websockets"] },
@@ -1167,7 +1168,9 @@ requires-dist = [
     { name = "gunicorn", specifier = ">=23.0.0" },
     { name = "msgspec", extras = ["yaml"], specifier = ">=0.19.0" },
     { name = "nonebot-adapter-onebot", specifier = ">=2.4.6" },
+    { name = "nonebot-plugin-alconna", specifier = "==0.59.4" },
     { name = "nonebot-plugin-apscheduler", specifier = ">=0.5.0" },
+    { name = "nonebot-plugin-htmlrender", specifier = "==0.6.7" },
     { name = "nonebot-plugin-osubot", specifier = ">=6.20.1" },
     { name = "nonebot-plugin-picstatus", specifier = ">=2.1.3.post1" },
     { name = "nonebot2", extras = ["fastapi", "websockets"], specifier = ">=2.4.2" },

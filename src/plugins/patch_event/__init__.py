@@ -1,6 +1,7 @@
 from nonebot.plugin import PluginMetadata
 
 from . import adapters as adapters
+from .config import Config
 from .patcher import patcher as patcher
 
 __plugin_meta__ = PluginMetadata(
@@ -8,5 +9,6 @@ __plugin_meta__ = PluginMetadata(
     description="Patch Event.get_log_string()",
     usage="None",
     type="application",
-    supported_adapters={"~onebot.v11"},
+    config=Config,
+    supported_adapters={"~onebot.v11", "~milky"},
 )

@@ -27,7 +27,13 @@ ADD docker/* /
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
-    ffmpeg locales locales-all fonts-noto && \
+    ffmpeg locales locales-all fonts-noto \
+    wget && \
+    wget -q https://packages.microsoft.com/config/debian/12/packages-microsoft-prod.deb && \
+    dpkg -i packages-microsoft-prod.deb && \
+    apt-get update && \
+    apt-get install -y --no-install-recommends dotnet-runtime-8.0 && \
+    rm -f packages-microsoft-prod.deb && \
     rm -rf /var/lib/apt/lists/* && \
     chmod +x /entrypoint.sh
 

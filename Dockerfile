@@ -2,9 +2,7 @@ FROM python:3.12-slim-bookworm AS builder
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
-    git ca-certificates python3-dev gcc g++ build-essential \
-    libffi-dev libssl-dev zlib1g-dev liblzma-dev libbz2-dev libreadline-dev \
-    libfreetype6-dev pkg-config
+    git ca-certificates
 
 ENV UV_LINK_MODE=copy
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
@@ -29,14 +27,7 @@ ADD docker/* /
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
-    ffmpeg locales locales-all fonts-noto \
-    wget && \
-    wget -q https://packages.microsoft.com/config/debian/12/packages-microsoft-prod.deb && \
-    dpkg -i packages-microsoft-prod.deb && \
-    apt-get update && \
-    apt-get install -y --no-install-recommends dotnet-runtime-8.0 && \
-    rm -f packages-microsoft-prod.deb && \
-    uvx --no-cache playwright@1.55.0 install chromium --with-deps && \
+    ffmpeg locales locales-all fonts-noto && \
     rm -rf /var/lib/apt/lists/* && \
     chmod +x /entrypoint.sh
 

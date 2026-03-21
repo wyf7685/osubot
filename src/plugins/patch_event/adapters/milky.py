@@ -55,7 +55,7 @@ class H(Highlight[MessageSegment, Message]):
 
     @classmethod
     def member(cls, member: Member) -> str:
-        return cls.name(member.user_id, member.nickname)
+        return cls.name(member.user_id, member.card or member.nickname)
 
     @classmethod
     def group_member(cls, group: Group, member: Member) -> str:

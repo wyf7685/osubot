@@ -1261,6 +1261,7 @@ dependencies = [
     { name = "nonebot-plugin-osubot" },
     { name = "nonebot2", extra = ["fastapi", "websockets"] },
     { name = "playwright" },
+    { name = "tortoise-orm" },
 ]
 
 [package.metadata]
@@ -1274,6 +1275,7 @@ requires-dist = [
     { name = "nonebot-plugin-osubot", specifier = ">=6.20.1" },
     { name = "nonebot2", extras = ["fastapi", "websockets"], specifier = ">=2.4.2" },
     { name = "playwright", specifier = "==1.58.0" },
+    { name = "tortoise-orm", specifier = "<1" },
 ]
 
 [[package]]
@@ -1945,22 +1947,23 @@ wheels = [
 
 [[package]]
 name = "tortoise-orm"
-version = "1.1.6"
+version = "0.25.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiosqlite" },
     { name = "anyio" },
     { name = "iso8601", marker = "python_full_version < '4'" },
     { name = "pypika-tortoise" },
+    { name = "pytz" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/40/76/629a5d69c170605dbdc10f3f3416d124fae05836860686ccd9e06726810c/tortoise_orm-1.1.6.tar.gz", hash = "sha256:30095a77aa7c3eb3ede1baf4b390a66b994dc7c4d0d06a609d23a16c50e55d0c", size = 377565, upload-time = "2026-03-05T07:24:26.561Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/78/44/8a75e91a5d0e2e2545485de3e084fac1f4ff2ba4859e39240fa204c748d5/tortoise_orm-0.25.4.tar.gz", hash = "sha256:88c231ebe158f1287fc9c9497313f9a46cfb70b66c458ba39900921a4e52d01b", size = 232871, upload-time = "2026-02-02T17:57:10.825Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/41/8e/e7e237dbdee717c8eac602fa9682df8ad9b43012a1b7760f59bb57eeddb1/tortoise_orm-1.1.6-py3-none-any.whl", hash = "sha256:70bd10d28dff9df889161e190c460c2339169ef47986765647ec53cb554031b2", size = 267314, upload-time = "2026-03-05T07:20:11.807Z" },
+    { url = "https://files.pythonhosted.org/packages/af/8c/c5825518f67fb9042c4020c272f4c872e10ea5358424e087eb943cef6561/tortoise_orm-0.25.4-py3-none-any.whl", hash = "sha256:a699e629632abf760d14794e8afd3579a9c844623d50a58a6fbdcd6f52b5a37d", size = 168512, upload-time = "2026-02-02T17:57:08.776Z" },
 ]
 
 [package.optional-dependencies]
 asyncmy = [
-    { name = "asyncmy" },
+    { name = "asyncmy", marker = "python_full_version < '4'" },
 ]
 asyncodbc = [
     { name = "asyncodbc", marker = "python_full_version < '4'" },

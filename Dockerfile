@@ -31,8 +31,7 @@ RUN apt-get update && \
     apt-get update && \
     apt-get install -y --no-install-recommends dotnet-runtime-8.0 && \
     rm -f packages-microsoft-prod.deb && \
-    rm -rf /var/lib/apt/lists/* && \
-    chmod +x /entrypoint.sh
+    rm -rf /var/lib/apt/lists/*
 
 ENV PYTHONPATH=/app \
     APP_MODULE=bot:app \

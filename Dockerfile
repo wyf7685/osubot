@@ -22,8 +22,6 @@ ENV TZ=Asia/Shanghai \
     LANGUAGE=zh_CN.UTF-8 \
     LC_ALL=zh_CN.UTF-8
 
-ADD docker/* /
-
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
     ca-certificates locales fonts-noto-cjk fonts-noto-color-emoji wget && \
@@ -45,4 +43,4 @@ ENV PATH="$VIRTUAL_ENV/bin:$PATH"
 COPY --from=builder /opt/venv /opt/venv
 
 VOLUME [ "/app" ]
-CMD [ "/bin/bash", "-c", "/entrypoint.sh" ]
+CMD [ "python3", "bot.py" ]

@@ -14,5 +14,19 @@ nonebot.load_all_plugins(
     plugin_dir=["src/plugins"],
 )
 
+
+def run_orm_upgrade() -> None:
+    import asyncio
+
+    from src.orm_upgrade import orm_upgrade
+
+    asyncio.run(orm_upgrade())
+
+
 if __name__ == "__main__":
-    nonebot.run()
+    import sys
+
+    if "orm-upgrade" not in sys.argv:
+        nonebot.run()
+    else:
+        run_orm_upgrade()

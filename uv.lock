@@ -11,6 +11,15 @@ resolution-markers = [
 ]
 
 [[package]]
+name = "aiofiles"
+version = "25.1.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/41/c3/534eac40372d8ee36ef40df62ec129bee4fdb5ad9706e58a29be53b2c970/aiofiles-25.1.0.tar.gz", hash = "sha256:a8d728f0a29de45dc521f18f07297428d56992a742f0cd2701ba86e44d23d5b2", size = 46354, upload-time = "2025-10-09T20:51:04.358Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bc/8a/340a1555ae33d7354dbca4faa54948d76d89a27ceef032c8c3bc661d003e/aiofiles-25.1.0-py3-none-any.whl", hash = "sha256:abe311e527c862958650f9438e859c1fa7568a141b22abcd015e120e86a85695", size = 14668, upload-time = "2025-10-09T20:51:03.174Z" },
+]
+
+[[package]]
 name = "aiosqlite"
 version = "0.22.1"
 source = { registry = "https://pypi.org/simple" }
@@ -101,6 +110,27 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/33/99/e280d1cd4a92e79cf90c163d0a5a58a55c631099c8b73f2b7f1414388a4f/arclet_alconna_tools-0.7.12.tar.gz", hash = "sha256:1039c2baafc3aeceabe996821cb4b3c9816f88166e36fbe9588c0ccb1341da58", size = 19724, upload-time = "2025-08-24T15:03:16.342Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/16/72/cb525cbc7410ab830a39be27e352142e18d9b7da977126f2b259c9dbad26/arclet_alconna_tools-0.7.12-py3-none-any.whl", hash = "sha256:5ac1d8c2bb72add69fb6d26d2ab6813aa98accdb94192696fb1ee6c32cf671fe", size = 23337, upload-time = "2025-08-24T15:03:15.023Z" },
+]
+
+[[package]]
+name = "bot7685-ext"
+version = "0.5.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/9a/d8/ec6865a4d54e041930ee14dcda6daaddc622da65c9188d75a7c7c1f76c16/bot7685_ext-0.5.1.tar.gz", hash = "sha256:9934aff63f2a894600edfcf2a99894aa61ad84b4b79e187621265366f0a6b1cb", size = 75814, upload-time = "2026-05-25T11:38:39.641Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/6d/fa/386404da40a81656c2602d2153020aea977a3489db85f09bfd04d1826761/bot7685_ext-0.5.1-cp312-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:e7026d8e1ff4c98501a3930713bc6c715c8ce4d16ebf0445f58bba7183297a4b", size = 519681, upload-time = "2026-05-25T11:38:38.413Z" },
+    { url = "https://files.pythonhosted.org/packages/13/b8/736dbdde67647efb6fabb268c0c215780b0adf7bc837e26d18d4144f4e08/bot7685_ext-0.5.1-cp312-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:b0489184f9c29014a7af7233962310f6c19de506e075f9b11cdcef23a8b0ee25", size = 541958, upload-time = "2026-05-25T11:38:40.334Z" },
+    { url = "https://files.pythonhosted.org/packages/9d/41/24d6f67c9f918a761591cf5f461a5c5e9aefefd555a0d7c5e61de7d5bb17/bot7685_ext-0.5.1-cp312-abi3-win_amd64.whl", hash = "sha256:84b7734d695d96257048acadf954a5f6b6bbd8d0def7d9c09f61f2fe1f67d8f7", size = 355327, upload-time = "2026-05-25T11:38:37.183Z" },
+]
+
+[package.optional-dependencies]
+htmlrender = [
+    { name = "httpx", extra = ["http2"] },
+    { name = "nonebot-plugin-htmlrender" },
+    { name = "nonebot2" },
+]
+nonebot = [
+    { name = "nonebot2" },
 ]
 
 [[package]]
@@ -1074,45 +1104,22 @@ wheels = [
 ]
 
 [[package]]
-name = "nonebot-plugin-filehost"
-version = "1.1.1"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "anyio" },
-    { name = "nonebot2", extra = ["fastapi"] },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/c6/92/9eec2789ca2b5fb4519acb476d056bd778a1bc4a3d7fc028ab719dc5d11e/nonebot_plugin_filehost-1.1.1.tar.gz", hash = "sha256:47d677a04321ccc57d4368cb447cc857b964d40b5e09fcdf4ec6a0ac7110b7c4", size = 6089, upload-time = "2024-03-01T02:58:03.619Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/65/d0/ebdf825493bfcf2ca3cc79521e536034424503684a33d98e6cbf84dd9e5c/nonebot_plugin_filehost-1.1.1-py3-none-any.whl", hash = "sha256:e77a1eb6de1b15aad1f4fa05566fbf05e07822ffcfe3def11a48a84cbb17e022", size = 7386, upload-time = "2024-03-01T02:58:01.74Z" },
-]
-
-[[package]]
 name = "nonebot-plugin-htmlrender"
-version = "0.7.1"
+version = "0.6.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "anyio" },
-    { name = "exceptiongroup" },
+    { name = "aiofiles" },
     { name = "jinja2" },
     { name = "markdown" },
-    { name = "nonebot-plugin-localstore" },
     { name = "nonebot2" },
     { name = "playwright" },
     { name = "pygments" },
     { name = "pymdown-extensions" },
     { name = "python-markdown-math" },
-    { name = "tenacity" },
-    { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/36/94/7e94eaf6a2f03988c3873853a78bb6d9e8ac91633f8cbfc5c75f72c57638/nonebot_plugin_htmlrender-0.7.1.tar.gz", hash = "sha256:66b3fe3c420e163eed2c6f74ceeb8da4bfcc7aefd65a1b3730e9f1a862b0cc58", size = 1735677, upload-time = "2026-06-18T05:37:31.299Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/69/b4/bb23fa23ff5a554a64dbfa849fd505f7270f25d9a178f153e9f685e9ee73/nonebot_plugin_htmlrender-0.6.7.tar.gz", hash = "sha256:968b06bdfef10e06ad64c9d945c89000b1eaa82a89d5bae71a0647a3a6271c38", size = 1392554, upload-time = "2025-08-19T03:41:09.054Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/7e/93/12729712493056443dcf0615230a65b57b333c891182fc2aedd94dfcb6ee/nonebot_plugin_htmlrender-0.7.1-py3-none-any.whl", hash = "sha256:4b7803f4233e292a72d2cbc80ce55ff63e8ce500ba3c83b9dbc54c402ed4dc6f", size = 1136184, upload-time = "2026-06-18T05:37:29.578Z" },
-]
-
-[package.optional-dependencies]
-filehost = [
-    { name = "nonebot-plugin-filehost" },
-    { name = "py-machineid" },
+    { url = "https://files.pythonhosted.org/packages/75/30/e307374ef0b83fe8dc36004d94332255ff746698af0adb47b3337a7e8305/nonebot_plugin_htmlrender-0.6.7-py3-none-any.whl", hash = "sha256:d782f20dbfd7573944ccd3e4dff2c69daaee8aa5e6f78443ef94057d4126e252", size = 1064240, upload-time = "2025-08-19T03:41:07.025Z" },
 ]
 
 [[package]]
@@ -1334,12 +1341,13 @@ name = "osubot"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
+    { name = "bot7685-ext", extra = ["htmlrender", "nonebot"] },
     { name = "gunicorn" },
     { name = "msgspec", extra = ["yaml"] },
     { name = "nonebot-adapter-milky" },
     { name = "nonebot-plugin-alconna" },
     { name = "nonebot-plugin-apscheduler" },
-    { name = "nonebot-plugin-htmlrender", extra = ["filehost"] },
+    { name = "nonebot-plugin-htmlrender" },
     { name = "nonebot-plugin-orm", extra = ["aiosqlite"] },
     { name = "nonebot-plugin-osubot" },
     { name = "nonebot2", extra = ["fastapi", "httpx", "websockets"] },
@@ -1348,12 +1356,13 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
+    { name = "bot7685-ext", extras = ["htmlrender", "nonebot"], specifier = "==0.5.1" },
     { name = "gunicorn", specifier = ">=23.0.0" },
     { name = "msgspec", extras = ["yaml"], specifier = ">=0.19.0" },
     { name = "nonebot-adapter-milky", specifier = ">=1.2.0" },
     { name = "nonebot-plugin-alconna", specifier = ">=0.62.0" },
     { name = "nonebot-plugin-apscheduler", specifier = ">=0.5.0" },
-    { name = "nonebot-plugin-htmlrender", extras = ["filehost"], specifier = ">=0.7.1" },
+    { name = "nonebot-plugin-htmlrender", specifier = "==0.6.7" },
     { name = "nonebot-plugin-orm", extras = ["aiosqlite"], specifier = ">=0.8.3" },
     { name = "nonebot-plugin-osubot", specifier = ">=7.0.1" },
     { name = "nonebot2", extras = ["fastapi", "httpx", "websockets"], specifier = ">=2.5.0" },
@@ -1601,18 +1610,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/88/fb/46dad6c0ae49ed230ab1b16c890c2b6314e2403e6c412976f4a72d64a527/propcache-0.5.2-cp314-cp314t-win_amd64.whl", hash = "sha256:d447bb0b3054be5818458fbb171208b1d9ff11eba14e18ca18b90cbb45767370", size = 47764, upload-time = "2026-05-08T21:02:07.353Z" },
     { url = "https://files.pythonhosted.org/packages/e7/c4/a47d0a63aa309d10d59ede6e9d4cff03a344a79d1f0f4cd0cd74997b53e0/propcache-0.5.2-cp314-cp314t-win_arm64.whl", hash = "sha256:fe67a3d11cd9b4efabfa45c3d00ffba2b26811442a73a581a94b67c2b5faccf6", size = 41140, upload-time = "2026-05-08T21:02:09.065Z" },
     { url = "https://files.pythonhosted.org/packages/3a/ed/1cdcab6ba3d6ab7feca11fc14f0eeea80755bb53ef4e892079f31b10a25f/propcache-0.5.2-py3-none-any.whl", hash = "sha256:be1ddfcbb376e3de5d2e2db1d58d6d67463e6b4f9f040c000de8e300295465fe", size = 14036, upload-time = "2026-05-08T21:02:10.673Z" },
-]
-
-[[package]]
-name = "py-machineid"
-version = "1.0.0"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "winregistry", marker = "sys_platform == 'win32'" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/f4/b0/c7fa6de7298a8f4e544929b97fa028304c0e11a4bc9500eff8689821bdbb/py_machineid-1.0.0.tar.gz", hash = "sha256:8a902a00fae8c6d6433f463697c21dc4ce98c6e55a2e0535c0273319acb0047a", size = 4629, upload-time = "2025-12-02T16:12:54.286Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/be/76/1ed8375cb1212824c57eb706e1f09f3f2ca4ed12b8d56b28a160e2d53505/py_machineid-1.0.0-py3-none-any.whl", hash = "sha256:910df0d5f2663bcf6739d835c4949f4e9cc6bb090a58b3dd766e12e5f768e3b9", size = 4926, upload-time = "2025-12-02T16:12:20.584Z" },
 ]
 
 [[package]]
@@ -2048,15 +2045,6 @@ wheels = [
 ]
 
 [[package]]
-name = "tenacity"
-version = "9.1.4"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/47/c6/ee486fd809e357697ee8a44d3d69222b344920433d3b6666ccd9b374630c/tenacity-9.1.4.tar.gz", hash = "sha256:adb31d4c263f2bd041081ab33b498309a57c77f9acf2db65aadf0898179cf93a", size = 49413, upload-time = "2026-02-07T10:45:33.841Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/d7/c1/eb8f9debc45d3b7918a32ab756658a0904732f75e555402972246b0b8e71/tenacity-9.1.4-py3-none-any.whl", hash = "sha256:6095a360c919085f28c6527de529e76a06ad89b23659fa881ae0649b867a9d55", size = 28926, upload-time = "2026-02-07T10:45:32.24Z" },
-]
-
-[[package]]
 name = "tqdm"
 version = "4.67.3"
 source = { registry = "https://pypi.org/simple" }
@@ -2313,15 +2301,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/b3/8f/705086c9d734d3b663af0e9bb3d4de6578d08f46b1b101c2442fd9aecaa2/win32_setctime-1.2.0.tar.gz", hash = "sha256:ae1fdf948f5640aae05c511ade119313fb6a30d7eabe25fef9764dca5873c4c0", size = 4867, upload-time = "2024-12-07T15:28:28.314Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/e1/07/c6fe3ad3e685340704d314d765b7912993bcb8dc198f0e7a89382d37974b/win32_setctime-1.2.0-py3-none-any.whl", hash = "sha256:95d644c4e708aba81dc3704a116d8cbc974d70b3bdb8be1d150e36be6e9d1390", size = 4083, upload-time = "2024-12-07T15:28:26.465Z" },
-]
-
-[[package]]
-name = "winregistry"
-version = "2.1.5"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/58/b4/57c8cd9c3a50b0b71ab924377a12326c528f822c35cc60d192dec423e3b0/winregistry-2.1.5.tar.gz", hash = "sha256:05525ecac026dbdd2d20428a532354138dc6711de8a8f8efdc40484131627ba8", size = 9862, upload-time = "2026-04-02T06:56:59.471Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/69/9b/5e05038bfe8e2109b83bfd7237668d5cd26f038380ed9cf4db4b441966d1/winregistry-2.1.5-py3-none-any.whl", hash = "sha256:84e597b8f06c985a6be397e8c75400c2d72797d24134eb740b7b2f3de13089c1", size = 8892, upload-time = "2026-04-02T06:56:58.401Z" },
 ]
 
 [[package]]

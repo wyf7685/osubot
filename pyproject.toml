@@ -5,17 +5,16 @@ description = "Bot7685 - osubot"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "nonebot2[httpx,websockets]>=2.5.0",
+    "nonebot2[fastapi,httpx,websockets]>=2.5.0",
     "nonebot-adapter-milky>=1.2.0",
     "nonebot-plugin-alconna>=0.62.0",
     "nonebot-plugin-apscheduler>=0.5.0",
-    "nonebot-plugin-htmlrender>=0.7.1",
+    "nonebot-plugin-htmlrender[filehost]>=0.7.1",
     "nonebot-plugin-orm[aiosqlite]>=0.8.3",
     "nonebot-plugin-osubot>=7.0.1",
     "gunicorn>=23.0.0",
     "msgspec[yaml]>=0.19.0",
     "playwright==1.60.0",
-    "bot7685-ext[nonebot]==0.4.5",
 ]
 
 [tool.ruff]

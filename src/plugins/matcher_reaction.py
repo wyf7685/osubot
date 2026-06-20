@@ -2,10 +2,13 @@ import contextlib
 import traceback
 from collections.abc import Generator, Iterable
 
-from nonebot import get_driver, on_type
+from nonebot import get_driver, on_type, require
 from nonebot.adapters import Bot, Event
 from nonebot.matcher import Matcher
 from nonebot.message import run_postprocessor, run_preprocessor
+from tarina import LRU
+
+require("nonebot_plugin_alconna")
 from nonebot_plugin_alconna import (
     CustomNode,
     SupportScope,
@@ -14,7 +17,6 @@ from nonebot_plugin_alconna import (
     get_target,
     message_reaction,
 )
-from tarina import LRU
 
 driver = get_driver()
 in_progess: dict[str, int] = {}

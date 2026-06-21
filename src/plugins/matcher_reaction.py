@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 import contextlib
 import traceback
 from collections.abc import Generator, Iterable

@@ -114,13 +114,13 @@ wheels = [
 
 [[package]]
 name = "bot7685-ext"
-version = "0.5.1"
+version = "0.5.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/9a/d8/ec6865a4d54e041930ee14dcda6daaddc622da65c9188d75a7c7c1f76c16/bot7685_ext-0.5.1.tar.gz", hash = "sha256:9934aff63f2a894600edfcf2a99894aa61ad84b4b79e187621265366f0a6b1cb", size = 75814, upload-time = "2026-05-25T11:38:39.641Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f5/67/bf875966393e5a7ae967157d4c2960c8415807214cb234d01ab98178b3a1/bot7685_ext-0.5.3.tar.gz", hash = "sha256:6a48686fd792c83e0d01562a7f006aa7158090768a2e40f48ac50273f568aaec", size = 78235, upload-time = "2026-07-26T16:46:09.01Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6d/fa/386404da40a81656c2602d2153020aea977a3489db85f09bfd04d1826761/bot7685_ext-0.5.1-cp312-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:e7026d8e1ff4c98501a3930713bc6c715c8ce4d16ebf0445f58bba7183297a4b", size = 519681, upload-time = "2026-05-25T11:38:38.413Z" },
-    { url = "https://files.pythonhosted.org/packages/13/b8/736dbdde67647efb6fabb268c0c215780b0adf7bc837e26d18d4144f4e08/bot7685_ext-0.5.1-cp312-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:b0489184f9c29014a7af7233962310f6c19de506e075f9b11cdcef23a8b0ee25", size = 541958, upload-time = "2026-05-25T11:38:40.334Z" },
-    { url = "https://files.pythonhosted.org/packages/9d/41/24d6f67c9f918a761591cf5f461a5c5e9aefefd555a0d7c5e61de7d5bb17/bot7685_ext-0.5.1-cp312-abi3-win_amd64.whl", hash = "sha256:84b7734d695d96257048acadf954a5f6b6bbd8d0def7d9c09f61f2fe1f67d8f7", size = 355327, upload-time = "2026-05-25T11:38:37.183Z" },
+    { url = "https://files.pythonhosted.org/packages/9a/2e/988831204d5e19033521672b7f73d7f8d553dde2328652b0edbb99c5d1af/bot7685_ext-0.5.3-cp312-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:01264e41db6953476e1fbf2bd76ad419ea85dba46c20fb1c98502ddaa10f89f6", size = 517660, upload-time = "2026-07-26T16:46:04.426Z" },
+    { url = "https://files.pythonhosted.org/packages/56/3f/b8e5d6a22cbc1b68fcda2eb07ddede3003624a5585535882fc957f13ec72/bot7685_ext-0.5.3-cp312-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:254b73b2f25992ae31b874e1cea1fdfc818c8ac41f66753186fd1269176f4b24", size = 539303, upload-time = "2026-07-26T16:46:06.15Z" },
+    { url = "https://files.pythonhosted.org/packages/68/96/7c6b2f5095699962d1644d8d7dde6a44f9e96dd7d98be800dbbe6d03211c/bot7685_ext-0.5.3-cp312-abi3-win_amd64.whl", hash = "sha256:582e640af3e650ef894b42aedfede5433b179c47f4a9e6a2309d9d0541aa7af7", size = 359796, upload-time = "2026-07-26T16:46:07.946Z" },
 ]
 
 [package.optional-dependencies]
@@ -1382,7 +1382,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "bot7685-ext", extras = ["htmlrender", "nonebot"], specifier = "==0.5.1" },
+    { name = "bot7685-ext", extras = ["htmlrender", "nonebot"], specifier = "==0.5.3" },
     { name = "gunicorn", specifier = ">=23.0.0" },
     { name = "msgspec", extras = ["yaml"], specifier = ">=0.19.0" },
     { name = "nonebot-adapter-milky", specifier = ">=1.2.0" },

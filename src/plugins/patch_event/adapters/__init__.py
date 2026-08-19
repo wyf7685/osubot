@@ -1,2 +1,6 @@
-from . import milky as milky
-from . import onebot11 as onebot11
+import contextlib
+
+with contextlib.suppress(ImportError):
+    from . import milky as milky
+with contextlib.suppress(ImportError):
+    from . import onebot11 as onebot11

@@ -14,3 +14,5 @@ wheels/
 /logs
 .env
 .env.*
+
+.vscode/settings.json

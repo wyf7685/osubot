@@ -7,6 +7,10 @@ traceback 渲染为高亮图片后以合并转发发出。
 
 import contextlib
 
+from nonebot import require
+
+require("nonebot_plugin_alconna")
+require("nonebot_plugin_htmlrender")
 from . import reaction as reaction
 
 with contextlib.suppress(ImportError):

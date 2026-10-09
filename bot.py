@@ -1,5 +1,4 @@
 import nonebot
-from bot7685_ext.nonebot import mount_plugin_loader_hook
 from nonebot.adapters.milky import Adapter as MilkyAdapter
 
 try:
@@ -10,7 +9,6 @@ except ImportError:
 from src.bootstrap import load_config, setup_logger
 
 setup_logger()
-mount_plugin_loader_hook()
 nonebot.init(_env_file=None, **load_config())
 nonebot.get_driver().register_adapter(MilkyAdapter)
 if OneBotV11Adapter is not None:
